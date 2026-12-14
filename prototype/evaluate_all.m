@@ -23,7 +23,9 @@ writetable(T2, fullfile(resDir, 'table2_restored.csv'));
 disp(T2);
 
 
+
 % ---- Table 1 vs Table 2 averages ----
+% This part compares degraded VS restored.
 name   = {'PSNR','MSE','SSIM','MS-SSIM','BRISQUE','NIQE','PIQE'};
 higher = [1 0 1 1 0 0 0];                 % 1 = higher is better
 a1 = T1{end,2:end};  a2 = T2{end,2:end};
@@ -34,7 +36,9 @@ for k = 1:7
 end
 
 
+
 % ---- 3-panel figures: Clean | Degraded | Enhanced ----
+% This part makes the comparing png files.
 for i = 1:24
     id = sprintf('kodim%02d', i);
     c = imread(fullfile(dataDir,'clean',[id '.png']));
@@ -50,7 +54,7 @@ for i = 1:24
 end
 
 
-fprintf('\nSaved table2_restored.csv and 24 triptychs in %s\n', resDir);
+fprintf('\nSaved table2_restored.csv and 24 comparison_figures in %s\n', resDir);
 
 function s = ternary(c, a, b)
     if c
