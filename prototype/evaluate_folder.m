@@ -1,15 +1,14 @@
 function T = evaluate_folder(imgDir, prefix, cleanDir)
+% This function is for SCORING ONLY.
 % EVALUATE_FOLDER gives a score table for 24 images in the folder.
-% This function opens the CLEAN images, so it is for SCORING ONLY. It must NEVER be called from the restoration code.
-%
-% INPUTS:
-%       imgDir : folder with the images to score (e.g. the degraded or restored folder)
-%       prefix : start of each file name in that folder (e.g. 'degraded_' or 'restored_')
-%       cleanDir : folder with the clean (original) images
-% OUTPUT:
-%       T : a table with 25 rows (24 images + one Average row) and the 7 metrics as columns
-%
 % Example: the file 'degraded_kodim03.png' is compared with 'kodim03.png'.
+
+
+%   imgDir : folder with the images to score (e.g. the degraded or restored folder)
+%   prefix : start of each file name in that folder (e.g. 'degraded_' or 'restored_')
+%   cleanDir : folder with the clean (original) images
+%   T : a table with 25 rows (24 images + one Average row) and the 7 metrics as columns
+
 
 names = strings(24,1); % empty list to store the 24 image names
 M = zeros(24,7);       % empty 24x7 table of numbers: one row per image, one column per metric
