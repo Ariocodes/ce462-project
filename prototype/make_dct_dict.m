@@ -4,8 +4,10 @@ function D = make_dct_dict(p, m)
 %   m = number of 1-D frequencies (16)  ->  64 x 256, redundancy 4x.
 
 D1 = zeros(p, m);
-for k = 0:m-1
-    v = cos((0:p-1)' * k * pi / m);
+t = (0:p-1)';       % t = 0:7
+
+for k = 0:m-1       % k = 0:15
+    v = cos(t * k * pi / m);
     if k > 0
         v = v - mean(v); % only the first atom keeps a DC component
     end

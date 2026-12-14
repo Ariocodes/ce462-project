@@ -9,7 +9,6 @@ if ~isfolder(fullfile(root,'results')), mkdir(fullfile(root,'results')); end
 
 P = default_params();
 idx = 1:24;     % <-- first try ONE image (idx = 1). Then set idx = 1:24 for the full run.
-P.step = 4;     % <-- quick test; set to 2 (or 1) for the real run
 
 L = struct('image', {}, 'sigma', {}, 'flagPct', {}, 'avgNnz', {}, 'seconds', {});
 

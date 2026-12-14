@@ -1,6 +1,6 @@
 % EVALUATE_ALL: scores all 24 restored images (Table 2), compares with Table 1, and saves
 % EVALUATION ONLY!!!!: this script opens the clean images.
-% Clean | Degraded | Enhanced figures. 
+
 
 
 
@@ -8,7 +8,9 @@ root = fileparts(mfilename('fullpath'));
 
 dataDir = fullfile(root, 'project_images');
 resDir = fullfile(root, 'results');
-trDir = fullfile(resDir, 'triptychs');
+
+% Clean | Degraded | Enhanced figures are saved here: 
+trDir = fullfile(resDir, 'comparison_figures');
 
 if ~isfolder(trDir)
     mkdir(trDir); 
