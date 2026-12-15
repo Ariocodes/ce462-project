@@ -1,4 +1,7 @@
 function m = compute_metrics(img, ref)
+% USED BY evaluate_folder.m
+
+
 % This function computes the 7 required  metrics for one image (To see progress. This function does the real scoring. 
 % Evaluate_folder calls this function for all 24 images to build Table 1 and Table 2)
 

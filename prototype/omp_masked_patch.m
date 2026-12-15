@@ -1,12 +1,15 @@
 function [bhat, nnzCoef, resHist] = omp_masked_patch(D, y, valid, epsPix, Kmax)
-% OMP_MASKED_PATCH  OMP (course textbook p. 37) for one patch.
+% USED BY restore_image.m
+
+
+% OMP_MASKED_PATCH  OMP for one patch.
 % Salt-and-pepper pixels are not used in the fit (masked OMP).
-%   D       : n x m dictionary A (unit-norm columns)
-%   y       : n x 1 noisy patch b
-%   valid   : n x 1 logical, false = salt-and-pepper pixel (not trusted)
-%   epsPix  : noise std per pixel (C * sigma_hat)
-%   Kmax    : maximum number of atoms (sparsity parameter K)
-%   bhat    : rebuilt full patch A*x (the masked pixels are filled in by the model)
+%   D : n x m dictionary A (unit-norm columns)
+%   y : n x 1 noisy patch b
+%   valid : n x 1 logical, false = salt-and-pepper pixel (not trusted)
+%   epsPix : noise std per pixel (C * sigma_hat)
+%   Kmax : maximum number of atoms (sparsity parameter K)
+%   bhat : rebuilt full patch A*x (the masked pixels are filled in by the model)
 %   nnzCoef : number of selected atoms, ||x||_0
 %   resHist : ||r|| after 0..Kmax atoms (for the sparsity vs. error plot)
 

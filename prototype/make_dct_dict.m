@@ -1,4 +1,7 @@
 function D = make_dct_dict(p, m)
+% USED BY restore_image.m
+
+
 % MAKE_DCT_DICT  Overcomplete 2-D DCT dictionary, (p^2) x (m^2), unit-norm atoms.
 %   p = patch side (8), 
 %   m = number of 1-D frequencies (16)  ->  64 x 256, redundancy 4x.

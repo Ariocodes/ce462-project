@@ -1,8 +1,9 @@
 function T = evaluate_folder(imgDir, prefix, cleanDir)
-% This function is for SCORING ONLY.
-% EVALUATE_FOLDER gives a score table for 24 images in the folder.
-% Example: the file 'degraded_kodim03.png' is compared with 'kodim03.png'.
+% USED BY evaluate_all.m
 
+
+% This function is for SCORING ONLY gives a score table for all 24 images.
+% Example: the file 'degraded_kodim03.png' is compared with 'kodim03.png'.
 
 %   imgDir : folder with the images to score (e.g. the degraded or restored folder)
 %   prefix : start of each file name in that folder (e.g. 'degraded_' or 'restored_')

@@ -1,4 +1,7 @@
 function [sigma, flag] = estimate_noise(y)
+% USED BY restore_image.m
+
+
 % ESTIMATE_NOISE  Blind noise estimate from the DEGRADED image only (no clean image involved).
 % y: degraded image, double, range [0,255]
 % sigma: estimated std of the Gaussian-like noise (gray levels)
